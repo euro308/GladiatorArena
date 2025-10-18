@@ -1,0 +1,1 @@
+Fight between B (ID 1) and A (ID 0): B won with 168 remaining HP, A lost. Current win/lose ratio: B: 1/0, A: 0/1
